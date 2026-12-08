@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@iconify-json/flag": "^1.2.16",
-    "@iconify-json/lucide": "^1.2.162",
+    "@iconify-json/lucide": "^1.2.163",
     "@iconify-json/simple-icons": "^1.2.105",
     "@nuxt/content": "^3.17.0",
     "@nuxt/image": "^2.2.1",
