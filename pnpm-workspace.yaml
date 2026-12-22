@@ -3,11 +3,4 @@ allowBuilds:
   unrs-resolver: true
   vue-demi: true
 minimumReleaseAgeExclude:
-  - '@nuxt/kit@4.6.4'
-  - '@nuxt/nitro-server@4.6.4'
-  - '@nuxt/schema@4.6.4'
-  - '@nuxt/vite-builder@4.6.4'
-  - '@nuxt/vite-server@4.6.4'
-  - nitropack@2.13.6
-  - nuxt@4.6.4
-  - unrouting@0.3.2
+  - '@nuxt/content@3.17.1'

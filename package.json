@@ -23,7 +23,7 @@
     "@iconify-json/flag": "^1.2.18",
     "@iconify-json/lucide": "^1.2.167",
     "@iconify-json/simple-icons": "^1.2.107",
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/image": "^2.2.1",
     "@nuxt/ui": "^4.13.3",
     "@nuxtjs/mdc": "^0.23.7",
@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
-    "@types/node": "24.x",
+    "@types/node": "^24.19.5",
     "eslint": "^10.17.0",
     "eslint-plugin-oxlint": "^1.98.0",
     "oxfmt": "^0.83.0",
