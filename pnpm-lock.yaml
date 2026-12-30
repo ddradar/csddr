@@ -46,8 +46,8 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.7.0)(supports-color@10.2.2)
       eslint-plugin-oxlint:
-        specifier: ^1.98.0
-        version: 1.98.0(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))
+        specifier: ^1.99.0
+        version: 1.99.0(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))
       oxfmt:
         specifier: ^0.84.0
         version: 0.84.0
@@ -3381,10 +3381,10 @@ packages:
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
 
-  eslint-plugin-oxlint@1.98.0:
-    resolution: {integrity: sha512-Vz4J5MtRBs/xBwb65Ovtl9COhjoW8SPfusUVPgmSRewMurLHNc9kMkgDwXVpizW7G2eVZEDY6XEdeZkrQ25aVQ==}
+  eslint-plugin-oxlint@1.99.0:
+    resolution: {integrity: sha512-OTgL51sXSY9e2D9F0HPY/3JjgzH6m4DCdWiBq/AinTu6TGUpqmWiSX7Y5yPfL1Mi9IlCFTpYxnIuR1ijyC2Y9Q==}
     peerDependencies:
-      oxlint: ~1.98.0
+      oxlint: ~1.99.0
 
   eslint-plugin-regexp@3.3.1:
     resolution: {integrity: sha512-58bGUci/AaWAo1ETj6Lsnmy6QXwnSyVONRA805828nnqp7vrTwdaQMc02vtowmYB3A5OB3SLr3r5HgmfxX4dLg==}
@@ -9525,7 +9525,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-oxlint@1.98.0(oxlint@1.99.0(oxlint-tsgolint@7.1.2000)):
+  eslint-plugin-oxlint@1.99.0(oxlint@1.99.0(oxlint-tsgolint@7.1.2000)):
     dependencies:
       jsonc-parser: 3.3.1
       oxlint: 1.99.0(oxlint-tsgolint@7.1.2000)
